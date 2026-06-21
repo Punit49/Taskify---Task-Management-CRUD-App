@@ -403,7 +403,7 @@ Grandparent2.addEventListener("click", () => {
 // * Output for event capturing -- 
 // Grandparent Click Eventlistner Active
 // Parent Click Eventlistner Active
-// Child Button Cliked...
+// Child Button Cliked... 
 
 // ? Event bubbling vs Event Caputring
 // Event Bubbling - It is default condititon in which an event triggered on child elements propgates upwards towards its parent and then grandparent and so on, it allows the parent element to respond to the event which was triggered by the the child element. 
